@@ -1,0 +1,23 @@
+2026-05-06 23:31:59,218 - INFO - Raw data loaded
+2026-05-06 23:31:59,323 - INFO - Data cleaned
+2026-05-06 23:31:59,459 - INFO - Tables created
+2026-05-06 23:31:59,534 - ERROR - patients failed: (pymysql.err.OperationalError) (1045, "Access denied for user 'username'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-06 23:33:57,659 - INFO - Raw data loaded
+2026-05-06 23:33:57,783 - INFO - Data cleaned
+2026-05-06 23:33:57,926 - INFO - Tables created
+2026-05-06 23:33:57,967 - ERROR - patients failed: (pymysql.err.OperationalError) (1045, "Access denied for user 'admin'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-06 23:34:37,656 - INFO - Raw data loaded
+2026-05-06 23:34:38,017 - INFO - Data cleaned
+2026-05-06 23:34:38,207 - INFO - Tables created
+2026-05-06 23:34:38,226 - ERROR - patients failed: (pymysql.err.OperationalError) (1045, "Access denied for user 'admin'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-06 23:35:47,941 - INFO - Raw data loaded
+2026-05-06 23:35:48,317 - INFO - Data cleaned
+2026-05-06 23:35:48,487 - INFO - Tables created
+2026-05-06 23:35:51,953 - INFO - patients loaded. Rows: 54860
+2026-05-06 23:35:54,140 - INFO - hospitals loaded. Rows: 39815
+2026-05-06 23:35:56,277 - INFO - doctors loaded. Rows: 40276
+2026-05-06 23:36:06,857 - INFO - admissions loaded. Rows: 54860
+2026-05-06 23:36:06,865 - INFO - Pipeline completed in 0.32 minutes

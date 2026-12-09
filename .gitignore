@@ -1,0 +1,16 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Empty/local database files
+*.sqlite
+
+# Secrets and credentials
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
