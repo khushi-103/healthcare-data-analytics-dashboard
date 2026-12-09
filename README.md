@@ -67,9 +67,9 @@ Custom DAX measures: Top Condition, Abnormal Test Result %
 
 ### Screenshots
 
-![Home](images/home.png)
-![Trends](images/trends.png)
-![Admission](images/admission.png)
+![Home](images/dashboard/home.png)
+![Trends](images/dashboard/trends.png)
+![Admission](images/dashboard/admissions.png)
 
 ## Data Limitations
 
